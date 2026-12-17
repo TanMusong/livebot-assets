@@ -1,7 +1,7 @@
 # 🤖 LiveBot 脚本介绍
 
 > [!TIP]
-> [LiveBuddy-windows-x64-抖音 抢先测试版](https://tanmusong.github.io) 已发布
+> [LiveBuddy-windows-x64-抖音 抢先测试版](https://github.com/TanMusong/live-buddy) 已发布
 > 
 > ⭐无人值守，主播开播自动进场工作，下播自动待机，同时支持主播通过消息主动暂停
 > 
