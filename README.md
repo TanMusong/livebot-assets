@@ -1,21 +1,7 @@
 # 🤖 LiveBot 脚本介绍
 
 > [!TIP]
-> [LiveBuddy-windows-x64-抖音 抢先测试版](https://github.com/TanMusong/live-buddy) 已发布
-> 
-> ⭐无人值守，主播开播自动进场工作，下播自动待机，同时支持主播通过消息主动暂停
-> 
-> ⭐欢迎入场 - 支持识别用户等级、粉丝等级，支持设置触发条件
-> 
-> ⭐感谢礼物 - 支持识别礼物名称价值
-> 
-> ⭐轮播消息 - 支持冷却时间、消息频次双限制，防止轮播刷屏
-> 
-> ⭐对话消息 - 支持为每个用户单独记录上下文，让机器人对话更智能
-> 
-> ⭐支持感谢点赞、分享、关注
-> 
-> ⭐AI消息 - 全功能支持AI回复，支持设置提示词，让AI回复更精确(需自备AI API)
+> 该仓库作为旧版发布仓库，已弃用，请访问源码仓库[douyin-livebot-userscripts](https://github.com/TanMusong/douyin-livebot-userscripts)
 
 ## 一、脚本简介
 
